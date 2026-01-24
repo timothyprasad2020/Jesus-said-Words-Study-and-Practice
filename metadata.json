@@ -1,0 +1,7 @@
+{
+  "name": "Disciples of Jesus- Jesus Said Words study and practice",
+  "description": "An in-depth Bible analysis tool focused on the teachings of Jesus. Discover profound truths from the New Testament and find topic-wise sermons from across the web using AI-powered search.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
